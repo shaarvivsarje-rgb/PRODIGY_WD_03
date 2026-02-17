@@ -1,0 +1,1 @@
+A fully functional and responsive Tic Tac Toe web application built with HTML, CSS, and Vanilla JavaScript. This project showcases strong fundamentals in frontend development, including dynamic DOM manipulation, turn-based logic implementation, win condition algorithms, and user-friendly UI design.
